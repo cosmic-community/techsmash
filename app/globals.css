@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    color: #1a1a2e;
+    background-color: #ffffff;
+  }
+}
+
+@layer components {
+  .article-content h1 {
+    @apply text-3xl font-bold mt-8 mb-4;
+  }
+
+  .article-content h2 {
+    @apply text-2xl font-bold mt-8 mb-3;
+  }
+
+  .article-content h3 {
+    @apply text-xl font-semibold mt-6 mb-3;
+  }
+
+  .article-content p {
+    @apply text-lg leading-relaxed mb-6 text-gray-700;
+  }
+
+  .article-content ul,
+  .article-content ol {
+    @apply mb-6 pl-6;
+  }
+
+  .article-content li {
+    @apply text-lg leading-relaxed mb-2 text-gray-700;
+  }
+
+  .article-content ul li {
+    @apply list-disc;
+  }
+
+  .article-content ol li {
+    @apply list-decimal;
+  }
+
+  .article-content blockquote {
+    @apply border-l-4 border-accent pl-6 py-2 my-6 italic text-gray-600;
+  }
+
+  .article-content a {
+    @apply text-accent-700 underline hover:text-accent-500 transition-colors;
+  }
+
+  .article-content img {
+    @apply rounded-lg my-6 w-full;
+  }
+
+  .article-content pre {
+    @apply bg-gray-900 text-gray-100 rounded-lg p-4 my-6 overflow-x-auto;
+  }
+
+  .article-content code {
+    @apply bg-gray-100 text-gray-800 px-1.5 py-0.5 rounded text-sm;
+  }
+
+  .article-content pre code {
+    @apply bg-transparent text-gray-100 p-0;
+  }
+}
